@@ -1,0 +1,9 @@
+
+    {
+        "personId" : 1,
+        "projectTitle":"E-commerce site",
+        "startDate":"2025-01-01",
+        "endDate":"2025-01-01",
+        "role":"Developer",
+        "description" : "Using HTML, CSS, Bootstrap"
+    }

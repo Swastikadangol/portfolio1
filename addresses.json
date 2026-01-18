@@ -1,0 +1,10 @@
+{
+    "personId" : 1,
+    "addressType":"Permanent",
+    "houseNo":"08",
+    "country":"Nepal",
+    "state":"Bagmati",
+    "district":"Lalitpur",
+    "city":"Khokana",
+    "wardNo":21
+}

@@ -1,0 +1,31 @@
+[
+    {
+        "personId" : 1,
+        "skillName":"HTML",
+        "skillLevel":"Intermediate",
+        "yearsOfExperience": ""
+    },
+    {   "personId" : 1,
+        "skillName":"CSS",
+        "skillLevel":"Intermediate",
+        "yearsOfExperience": ""
+    },
+    {
+        "personId" : 1,
+        "skillName":"JavaScript",
+        "skillLevel":"Intermediate",
+        "yearsOfExperience": ""
+    },
+    {
+        "personId" : 1,
+        "skillName":"React",
+        "skillLevel":"Beginner",
+        "yearsOfExperience": ""
+    },
+    {
+        "personId" : 1,
+        "skillName":"Database",
+        "skillLevel":"Beginner",
+        "yearsOfExperience": ""
+    }
+]

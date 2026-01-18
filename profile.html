@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Swastika Dangol</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="loading" id="loading">Loading profile...</div>
+        
+        <header class="profile-header" id="profileHeader">
+            <div class="header-content">
+                <div class="profile-info">
+                    <h1 id="fullName"></h1>
+                    <p class="bio" id="bio"></p>
+                    <p class="dob" id="dob"></p>
+                </div>
+                <div class="profile-photo-container">
+                    <img src="profile.jpeg" 
+                         alt="Profile Photo" 
+                         class="profile-photo" 
+                         id="profilePhoto">
+                </div>
+            </div>
+        </header>
+
+         <section class="section contact-section" id="contactSection">
+            <h2>Contact Information</h2>
+            <div id="contactContent"></div>
+        </section>
+
+        <section class="section address-section" id="addressSection">
+            <h2>Address Information</h2>
+            <div id="addressContent"></div>
+        </section>
+
+        <section class="section skills-section" id="skillsSection">
+            <h2>Skills</h2><br>
+            <div id="skillsContent"></div>
+        </section>
+
+        <section class="section education-section" id="educationSection">
+            <h2>Education</h2><br>
+            <div id="educationContent"></div>
+        </section>
+
+        <section class="section projects-section" id="projectsSection">
+            <h2>Projects</h2><br>
+            <div id="projectsContent"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+</html>

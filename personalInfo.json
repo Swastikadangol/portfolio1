@@ -1,0 +1,10 @@
+{
+    "personId":1,
+    "firstName":"Swastika",
+    "middleName" : "",
+    "lastName":"Dangol",
+    "dateOfBirth":"2061-02-22",
+    "email":"dangolswastika2018@gmail.com",
+    "phoneNo":9869562911,
+    "bio" : "BSc.CSIT Student"
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "personId" : 1,
+        "degree":"Bachelor",
+        "institution":"Patan Multiple Campus",
+        "boardOrUniversity":"Tribhuwan University",
+        "passingYear":""
+    },
+    {
+        "personId" : 1,
+        "degree":"Plus2",
+        "institution":"Adarsha Saula Yubak Secondary School",
+        "boardOrUniversity":"NEB",
+        "passingYear":"2022-01-01"
+    },
+    {
+        "personId" : 1,
+        "degree":"Schooling",
+        "institution":"Adarsha Saula Yubak Secondary School",
+        "boardOrUniversity":"NEB",
+        "passingYear":"2020-01-01"
+    }
+]
